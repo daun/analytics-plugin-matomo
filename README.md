@@ -93,6 +93,7 @@ analytics.plugins.matomo.paq(['setUserId', 'user-123'])
 - **`enableLinkTracking`** — Track clicks on outbound links and downloads. Default: `true`.
 - **`enableHeartBeatTimer`** — Improve time-on-page accuracy. `true` uses the Matomo default active time, a number sets the active time in seconds, `false` disables it. Default: `true`.
 - **`enableCrossDomainLinking`** — Stitch visits across multiple owned domains. Default: `false`.
+- **`enableJSErrorTracking`** — Track uncaught JavaScript errors as events. Default: `false`.
 - **`disablePerformanceTracking`** — Disable page performance tracking. Default: `false`.
 
 These cover the most common Matomo settings. For the complete, authoritative list of options and their types, see the config definition in the source: [`src/types.ts`](https://github.com/daun/analytics-plugin-matomo/blob/main/src/types.ts).

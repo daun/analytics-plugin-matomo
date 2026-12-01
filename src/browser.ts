@@ -31,6 +31,7 @@ const defaults: MatomoPluginConfig = {
 	enableLinkTracking: true,
 	enableHeartBeatTimer: true,
 	enableCrossDomainLinking: false,
+	enableJSErrorTracking: false,
 	disablePerformanceTracking: false,
 	domains: undefined,
 }
@@ -162,6 +163,10 @@ export function buildSetupCommands(config: MatomoPluginConfig): unknown[][] {
 
 	if (config.enableCrossDomainLinking) {
 		commands.push(['enableCrossDomainLinking'])
+	}
+
+	if (config.enableJSErrorTracking) {
+		commands.push(['enableJSErrorTracking'])
 	}
 
 	if (config.disablePerformanceTracking) {

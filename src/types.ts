@@ -55,6 +55,9 @@ export interface MatomoPluginConfig {
 	/** Enable cross domain linking to stitch visits across owned domains. Default: `false`. */
 	enableCrossDomainLinking?: boolean
 
+	/** Track uncaught JavaScript errors as events. Default: `false`. */
+	enableJSErrorTracking?: boolean
+
 	/** Disable page performance tracking. Default: `false`. */
 	disablePerformanceTracking?: boolean
 

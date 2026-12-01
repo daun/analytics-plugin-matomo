@@ -139,6 +139,18 @@ describe('initialize', () => {
 		expect(window._paq).toContainEqual(['enableCrossDomainLinking'])
 		expect(window._paq).toContainEqual(['disablePerformanceTracking'])
 	})
+
+	it('pushes enableJSErrorTracking when configured', () => {
+		setup({ ...baseOptions, enableJSErrorTracking: true })
+
+		expect(window._paq).toContainEqual(['enableJSErrorTracking'])
+	})
+
+	it('does not push enableJSErrorTracking by default', () => {
+		setup(baseOptions)
+
+		expect(window._paq).not.toContainEqual(['enableJSErrorTracking'])
+	})
 })
 
 describe('buildSetupCommands', () => {
